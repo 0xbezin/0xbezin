@@ -1,12 +1,37 @@
-<img src="https://raw.githubusercontent.com/0xbezin/0xbezin/982b4619bd7569ec6cee50622a56a501ea2455d4/banner.svg" width="100%" alt="0xbezin — fuçando até funcionar."/>
+<img src="./assets/sky-world.svg" alt="0xbezin — céu voxel animado, bots, automações e soluções digitais" width="100%"/>
 
-### Salve, eu sou o Bezin.
+## Prazer, sou o Bezin.
 
-Curto mexer com código, automatizar umas coisas e testar ideias até sair alguma coisa legal.
+Trabalho com **desenvolvimento de bots e automações para Discord**. Gosto de pegar uma necessidade real e transformar em uma ferramenta que facilita o dia a dia de quem administra comunidades e equipes. 
 
-Uso o GitHub pra guardar meus projetos, compartilhar o que tô fazendo e aprender na prática. Ainda tem muita coisa pra construir por aqui.
+Meu foco é fazer sistemas organizados, com identidade própria e fáceis de usar — desde os comandos e a lógica até os detalhes do painel de atendimento.
 
-**O que tem por aqui**  
-[Meus repositórios](https://github.com/0xbezin?tab=repositories) · [Histórico de contribuições](https://github.com/0xbezin#contribution-activity)
+### O que eu faço
 
-<sub>bezin / 0x</sub>
+| | Soluções |
+| :---: | :--- |
+| <img src="./assets/bot.svg" width="36" alt="Bot pixel"/> | **Bots personalizados** · Comandos, interações e recursos sob medida para servidores Discord. |
+| <img src="./assets/ticket.svg" width="36" alt="Ticket pixel"/> | **Sistemas de atendimento** · Tickets, organização de solicitações e fluxos para equipes de suporte. |
+| <img src="./assets/panel.svg" width="36" alt="Painel pixel"/> | **Painéis e automações** · Controle de acessos, registros de atividade e interfaces com identidade visual própria. |
+| <img src="./assets/cloud.svg" width="36" alt="Nuvem pixel"/> | **Deploy e configuração** · Estruturação de projetos Node.js e configuração de hospedagem. |
+
+### Minha stack
+
+<img src="./assets/code.svg" width="28" alt="Código pixel"/> **JavaScript** · **Node.js** · **discord.js** · **Git/GitHub** · **Render**
+
+### Projetos e colaboração
+
+Mantenho projetos em desenvolvimento e repositórios privados quando há código ou informações que não precisam ficar públicos. Aqui você encontra meu portfólio, meus repositórios públicos e meu histórico de atividade.
+
+[Explorar repositórios públicos ↗](https://github.com/0xbezin?tab=repositories) · [Ver contribuições ↗](https://github.com/0xbezin#contribution-activity)
+
+---
+
+### Tem uma ideia de projeto?
+
+Se você precisa de um bot personalizado, de um sistema de atendimento ou quer melhorar a organização do seu servidor, vamos conversar sobre o que funciona para o seu caso.
+
+**[Propor um projeto pelo GitHub ↗](https://github.com/0xbezin/0xbezin/issues/new)**  
+<sub>O canal do GitHub é público: não compartilhe tokens, credenciais ou dados confidenciais.</sub>
+
+<sub>0xbezin · código, automação e comunidades.</sub>
