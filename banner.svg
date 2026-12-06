@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+ <title id="title">0xbezin — código, tecnologia e criatividade</title>
+ <desc id="desc">Banner escuro com grade de terminal, monograma hexadecimal e detalhes neon em verde.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d15"/><stop offset="1" stop-color="#101d25"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6ee7b7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#10b981" stop-opacity=".22"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ba6b9" stroke-opacity=".085" stroke-width="1"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="1198" height="348" rx="18"/></clipPath>
+ </defs>
+ <g clip-path="url(#clip)">
+ <rect width="1200" height="350" fill="url(#bg)"/>
+ <rect width="1200" height="350" fill="url(#grid)"/>
+ <ellipse cx="1050" cy="195" rx="270" ry="280" fill="url(#glow)"/>
+ <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+ <g font-family="monospace">
+  <circle cx="42" cy="42" r="5" fill="#f87171"/>
+  <circle cx="59" cy="42" r="5" fill="#fbbf24"/>
+  <circle cx="76" cy="42" r="5" fill="#34d399"/>
+  <text x="101" y="47" fill="#94a3b8" font-size="13" letter-spacing="1">0xbezin / perfil</text>
+  <text x="1158" y="47" text-anchor="end" fill="#6ee7b7" font-size="13" letter-spacing="1">● ONLINE</text>
+  <path d="M42 70H1158" stroke="#223541"/>
+  <text x="55" y="122" fill="#6ee7b7" font-size="17" letter-spacing="3">[ OLÁ, MUNDO! ]</text>
+  <text x="48" y="210" font-size="81" font-weight="bold" fill="#f1f5f9" letter-spacing="-5">0x<tspan fill="#6ee7b7">bezin</tspan><tspan fill="#22d3ee">_</tspan></text>
+  <text x="55" y="252" fill="#cbd5e1" font-size="19">Transformando ideias em código.</text>
+  <text x="55" y="284" fill="#7893a7" font-size="14" letter-spacing="1">TECNOLOGIA  /  AUTOMAÇÃO  /  IA</text>
+  <g transform="translate(918 105)">
+   <path d="M20 0H120L170 85 120 170H20L-30 85Z" fill="#0d1821" stroke="#284957" stroke-width="1.2"/>
+   <path d="M27 17H113L153 85 113 153H27L-13 85Z" fill="none" stroke="#34d399" stroke-opacity=".48" stroke-dasharray="4 7"/>
+   <path d="M33 63L10 85 33 107M107 63L130 85 107 107M84 53L56 117" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+   <circle cx="20" cy="0" r="3" fill="#6ee7b7"/><circle cx="120" cy="170" r="3" fill="#22d3ee"/>
+  </g>
+  <path d="M42 308H1158" stroke="#223541"/>
+  <text x="55" y="332" fill="#7893a7" font-size="12">BUILD. LEARN. REPEAT.</text>
+  <text x="1158" y="332" text-anchor="end" fill="#6ee7b7" font-size="12">&gt; sempre evoluindo</text>
+ </g>
+ </g>
+ <rect x=".5" y=".5" width="1199" height="349" rx="18" fill="none" stroke="#284957"/>
+</svg>
