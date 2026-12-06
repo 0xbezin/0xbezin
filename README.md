@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="0xbezin — fuçando até funcionar."/>
+<img src="https://raw.githubusercontent.com/0xbezin/0xbezin/982b4619bd7569ec6cee50622a56a501ea2455d4/banner.svg" width="100%" alt="0xbezin — fuçando até funcionar."/>
 
 ### Salve, eu sou o Bezin.
 
